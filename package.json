@@ -1,0 +1,34 @@
+{
+  "name": "projectdoc-ai",
+  "displayName": "ProjectDoc AI",
+  "description": "VS Code extension prototype to analyze a project and generate structured technical documentation.",
+  "version": "0.1.0",
+  "publisher": "skilldev",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": ["Other"],
+  "activationEvents": [
+    "onCommand:projectdoc-ai.analyzeProject"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "projectdoc-ai.analyzeProject",
+        "title": "ProjectDoc AI: Analyze this project and generate technical documentation"
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/vscode": "^1.79.0",
+    "typescript": "^5.5.0",
+    "vscode": "^1.1.37"
+  }
+}

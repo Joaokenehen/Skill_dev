@@ -1,0 +1,8 @@
+{
+  "name": "sample-app",
+  "version": "0.1.0",
+  "description": "Simulated sample project to demonstrate ProjectDoc AI analysis.",
+  "scripts": {
+    "test": "node ./tests/order.test.js"
+  }
+}
